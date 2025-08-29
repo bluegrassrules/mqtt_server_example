@@ -319,5 +319,15 @@
         "x": 440,
         "y": 40,
         "wires": []
+    },
+    {
+        "id": "92936fa375f2e63e",
+        "type": "comment",
+        "z": "d21619795bb036a5",
+        "name": "Added projects",
+        "info": "",
+        "x": 840,
+        "y": 180,
+        "wires": []
     }
 ]
